@@ -1,0 +1,9 @@
+DB_CGL_scale - Yet another version of model airplane center of gravity scale.
+
+This code and downloadable 3D printed parts were inspired by aaromalila's CG-scale-mod at https://github.com/aaromalila/CG-scale-mod. For a full background please refer to the RC Groups thread 'CG Scale geek way' at https://www.rcgroups.com/forums/showthread.php?2917114-CG-Scale-geek-way.
+
+Hardware and wiring
+
+Software installation
+
+Initial configuration
