@@ -4,6 +4,8 @@ This code and downloadable 3D printed parts were inspired by aaromalila's CG-sca
 
 Hardware and wiring
 
+![Wiring diagram](https://raw.githubusercontent.com/dsbeach/DB_CG_scale/master/images/WiringDiagram.png)
+
 Software installation
 
 Initial configuration
