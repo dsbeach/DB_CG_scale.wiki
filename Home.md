@@ -8,4 +8,12 @@ Hardware and wiring
 
 Software installation
 
+
 Initial configuration
+
+Here are a couple of videos to help you properly calibrate and configure your scale
+
+DB_CG_scale initial calibration
+
+
+![DB_CG_scale configuring options](https://youtu.be/wDzZt3Wi2O0)
