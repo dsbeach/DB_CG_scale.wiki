@@ -8,6 +8,17 @@ This code and downloadable 3D printed parts were inspired by aaromalila's CG-sca
 
 ## Software installation
 
+Below are the required Arduino libraries for this sketch.  Just copy the .zip files to your Arduino libraries folder.
+
+MovingAverage [https://github.com/sofian/MovingAverage](https://github.com/sofian/MovingAverage)
+HX711 [https://github.com/bogde/HX711](https://github.com/bogde/HX711)
+NewLiquidCrystal [https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home](https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home)
+
+To install this sketch you must download and unzip (or clone) this repository.  Then open the DB_CG_scale.ino file using the Arduino software.  Make sure you have correctly specified your Arduino device and clock rate. Once the sketch is loaded, **disconnect the PC before performing setup and calibration**.
+
+_No changes to source code are necessary unless your LCD's I2C address something other than 0x3f.  This address is specified in the i2c_lcd.h file of the sketch._
+
+
 
 ## Initial configuration
 
